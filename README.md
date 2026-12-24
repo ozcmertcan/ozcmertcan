@@ -1,6 +1,6 @@
 # Merhaba, ben Mertcan Özcan
 
-Bilişim Güvenliği Teknolojisi öğrencisiyim. Belediyelerin ve işletmelerin günlük işlerini kolaylaştıran uygulamalar geliştiriyorum. Bir projede kullanıcı ekranlarından veritabanına ve kuruluma kadar, yazılımın sahada nasıl çalıştığıyla ilgileniyorum.
+Bilişim Güvenliği Teknolojisi öğrencisiyim. Belediyelerin ve işletmelerin günlük işlerini kolaylaştıran yazılımlar uygulamalar geliştiriyorum. Bir projede kullanıcı ekranlarından veritabanına ve kuruluma kadar, yazılımın sahada nasıl çalıştığıyla ilgileniyorum.
 
 ## Projelerim
 
