@@ -18,7 +18,6 @@ Bir oto servisinin araç ve servis geçmişini takip etmesi için geliştirdiği
 
 - **Web geliştirme:** HTML, CSS, JavaScript ve TypeScript.
 - **Veri ve sunucu tarafı:** PostgreSQL, Supabase, SQLite ve Edge Functions.
-- **Yayınlama ve entegrasyon:** Git, GitHub, Cloudflare, Corvass SMS ve Gemini ile içerik denetimi.
 
 ## Hedeflerim
 
