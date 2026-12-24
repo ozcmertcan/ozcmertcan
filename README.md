@@ -10,9 +10,9 @@ Gülüç Belediyesi için geliştirdiğim çevre bildirim ve takip uygulaması. 
 
 [Canlı uygulama](https://sorunsuzcevrem.com)
 
-### Sercan Oto
+### [Sercan Oto](https://github.com/ozcmertcan/Oto-Servis)
 
-Bir oto servisinin araç ve servis geçmişini takip etmesi için geliştirdiğim uygulama. Plaka değiştiğinde araç geçmişini şasi numarası üzerinden koruyan kayıt akışını, servis PDF’lerini ve USB yedekleme sürecini geliştirdim.
+Sercan Oto için geliştirdiğim web tabanlı araç ve servis takip sistemi. Plaka ve şasiyle arama, servis geçmişi, işletmeye özel PDF raporu ve USB yedekleme özelliklerini geliştirdim. Uygulamaya PIN ile giriş, tek tuşla tema değiştirme ve Türkçe sesle yazma ekledim. Windows için taşınabilir paket olarak teslim ettim.
 
 ## Kullandığım teknolojiler
 
