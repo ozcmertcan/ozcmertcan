@@ -16,7 +16,8 @@ Sercan Oto için geliştirdiğim web tabanlı araç ve servis takip sistemi. Pla
 
 ## Kullandığım teknolojiler
 
-- **Web geliştirme:** HTML, CSS, JavaScript ve TypeScript.
+- **Web geliştirme:** HTML, CSS, JavaScript, TypeScript ve AngularJS.
+- **Programlama dilleri:** Java ve C.
 - **Veri ve sunucu tarafı:** PostgreSQL, Supabase, SQLite ve Edge Functions.
 
 ## Hedeflerim
