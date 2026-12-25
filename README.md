@@ -1,4 +1,4 @@
-<img src="assets/profile/profil.png" alt="Mertcan Özcan · Web uygulamaları ve bilişim güvenliği" width="100%">
+<img src="assets/profile/profil-yesil-krem.png" alt="Mertcan Özcan · Web uygulamaları ve bilişim güvenliği" width="100%">
 
 ## Hakkımda
 
@@ -7,8 +7,8 @@ Bilişim Güvenliği Teknolojisi öğrencisiyim. Belediyelerin ve işletmelerin 
 ## Projelerim
 
 <p>
-  <a href="https://github.com/ozcmertcan/Sorunsuz-Cevrem"><img src="assets/profile/sorunsuz-cevrem.png" width="49%" alt="Sorunsuz Çevrem · Gülüç Belediyesi için çevre bildirim ve takip uygulaması"></a>
-  <a href="https://github.com/ozcmertcan/Oto-Servis"><img src="assets/profile/sercan-oto.png" width="49%" alt="Sercan Oto · Araç geçmişi ve servis kayıtları için takip uygulaması"></a>
+  <a href="https://github.com/ozcmertcan/Sorunsuz-Cevrem"><img src="assets/profile/sorunsuz-cevrem-yesil-krem.png" width="49%" alt="Sorunsuz Çevrem · Gülüç Belediyesi için çevre bildirim ve takip uygulaması"></a>
+  <a href="https://github.com/ozcmertcan/Oto-Servis"><img src="assets/profile/sercan-oto-yesil-krem.png" width="49%" alt="Sercan Oto · Araç geçmişi ve servis kayıtları için takip uygulaması"></a>
 </p>
 
 ### [Sorunsuz Çevrem](https://github.com/ozcmertcan/sorunsuz-cevrem)
