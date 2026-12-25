@@ -1,8 +1,15 @@
-# Merhaba, ben Mertcan Özcan
+<img src="assets/profile/profil.png" alt="Mertcan Özcan · Web uygulamaları ve bilişim güvenliği" width="100%">
 
-Bilişim Güvenliği Teknolojisi öğrencisiyim. Belediyelerin ve işletmelerin günlük işlerini kolaylaştıran yazılımlar uygulamalar geliştiriyorum. Bir projede kullanıcı ekranlarından veritabanına ve kuruluma kadar, yazılımın sahada nasıl çalıştığıyla ilgileniyorum.
+## Hakkımda
+
+Bilişim Güvenliği Teknolojisi öğrencisiyim. Belediyelerin ve işletmelerin günlük işlerini kolaylaştıran uygulamalar geliştiriyorum. Bir projede kullanıcı ekranlarından veritabanına ve kuruluma kadar, yazılımın sahada nasıl çalıştığıyla ilgileniyorum.
 
 ## Projelerim
+
+<p>
+  <a href="https://github.com/ozcmertcan/Sorunsuz-Cevrem"><img src="assets/profile/sorunsuz-cevrem.png" width="49%" alt="Sorunsuz Çevrem · Gülüç Belediyesi için çevre bildirim ve takip uygulaması"></a>
+  <a href="https://github.com/ozcmertcan/Oto-Servis"><img src="assets/profile/sercan-oto.png" width="49%" alt="Sercan Oto · Araç geçmişi ve servis kayıtları için takip uygulaması"></a>
+</p>
 
 ### [Sorunsuz Çevrem](https://github.com/ozcmertcan/sorunsuz-cevrem)
 
