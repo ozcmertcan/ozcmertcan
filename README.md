@@ -1,4 +1,4 @@
-<img src="assets/profile/profil-kalem.gif" alt="Mertcan Özcan · Web uygulamaları ve bilişim güvenliği · İşletmeler ve kurumlar için yazılım geliştirme" width="100%">
+<img src="assets/profile/profil-kalem-mo.gif" alt="Mertcan Özcan · Web uygulamaları ve bilişim güvenliği · İşletmeler ve kurumlar için yazılım geliştirme" width="100%">
 
 ## Hakkımda
 
